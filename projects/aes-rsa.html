@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d16">
+  <meta name="description" content="دراسة تعريفية لمشروع تخرج حول تشفير الفيديو باستخدام تقنية هجينة AES-RSA.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/projects/aes-rsa.html">
+  <title>دراسة مشروع AES-RSA | Mohamed Bengrira</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="case-study-page">
+  <main class="case-study-shell">
+    <div class="case-study-top">
+      <a class="case-study-back" href="../index.html#projects" data-i18n="back">← العودة إلى ملف الأعمال</a>
+      <div class="case-study-languages" role="group" aria-label="Language selection">
+        <button type="button" data-lang="ar" aria-pressed="true">العربية</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <header class="case-study-hero">
+      <span class="case-study-kicker" data-i18n="kicker">مشروع نهاية الدراسة · ماستر</span>
+      <h1 data-i18n="title">تشفير الفيديو باستخدام تقنية هجينة AES-RSA</h1>
+      <p data-i18n="intro">يتناول مشروع التخرج موضوع حماية ملفات الفيديو من خلال الجمع بين التشفير المتماثل AES والتشفير غير المتماثل RSA ضمن نموذج تشفير هجين.</p>
+      <div class="case-study-tags"><span>AES</span><span>RSA</span><span data-i18n="tag">التشفير وأمن المعلومات</span></div>
+    </header>
+    <section class="case-study-section">
+      <h2 data-i18n="overview-title">الفكرة العامة</h2>
+      <p data-i18n="overview">يجمع التشفير الهجين بين كفاءة خوارزمية متماثلة في معالجة البيانات، واستخدام خوارزمية غير متماثلة لحماية مفتاح التشفير. يشرح هذا العرض المبدأ العام المرتبط بموضوع المشروع.</p>
+      <div class="case-study-flow" aria-label="AES and RSA hybrid encryption concept">
+        <span data-i18n="flow-aes">AES · تشفير المحتوى</span><b aria-hidden="true">＋</b><span data-i18n="flow-rsa">RSA · حماية المفتاح</span><b aria-hidden="true">→</b><span data-i18n="flow-result">محتوى محمي</span>
+      </div>
+    </section>
+    <section class="case-study-section">
+      <h2 data-i18n="roles-title">دور كل تقنية</h2>
+      <div class="case-study-grid">
+        <article class="case-study-step"><strong>01 / AES</strong><h3 data-i18n="aes-title">التشفير المتماثل</h3><p data-i18n="aes-desc">يُستخدم AES لتشفير بيانات الفيديو بمفتاح متماثل. يناسب هذا النهج التعامل مع محتوى كبير الحجم.</p></article>
+        <article class="case-study-step"><strong>02 / RSA</strong><h3 data-i18n="rsa-title">التشفير غير المتماثل</h3><p data-i18n="rsa-desc">يمكن استخدام RSA لحماية مفتاح AES، بدلًا من تطبيق التشفير غير المتماثل على ملف الفيديو كاملًا.</p></article>
+      </div>
+    </section>
+    <section class="case-study-section">
+      <h2 data-i18n="workflow-title">تسلسل الفكرة</h2>
+      <ol>
+        <li data-i18n="step1">تجهيز مفتاح تشفير متماثل للمحتوى.</li>
+        <li data-i18n="step2">استخدام AES لتشفير بيانات الفيديو.</li>
+        <li data-i18n="step3">حماية مفتاح AES باستخدام RSA وفق آلية تبادل مفاتيح مناسبة.</li>
+        <li data-i18n="step4">يستخدم الطرف المخوّل المفتاح المستعاد لفك تشفير المحتوى.</li>
+      </ol>
+    </section>
+    <section class="case-study-section case-study-note">
+      <h2 data-i18n="scope-title">حدود هذا العرض</h2>
+      <p data-i18n="scope">هذه الصفحة تشرح الفكرة العامة المستفادة من عنوان المشروع فقط. لم تُضف تفاصيل تنفيذ أو نتائج اختبارات أو صورًا أو مستودعًا برمجيًا لعدم توفرها ضمن الملفات المصدرية. ينبغي إضافة هذه المواد بعد مراجعة تقرير المشروع الأصلي.</p>
+    </section>
+    <footer class="case-study-footer"><span>© <span id="year"></span> Mohamed Bengrira</span><a class="case-study-back" href="../index.html#contact" data-i18n="contact">التواصل</a></footer>
+  </main>
+  <script>
+    const dict = {
+      ar: {back:'← العودة إلى ملف الأعمال',kicker:'مشروع نهاية الدراسة · ماستر',title:'تشفير الفيديو باستخدام تقنية هجينة AES-RSA',intro:'يتناول مشروع التخرج موضوع حماية ملفات الفيديو من خلال الجمع بين التشفير المتماثل AES والتشفير غير المتماثل RSA ضمن نموذج تشفير هجين.',tag:'التشفير وأمن المعلومات', 'overview-title':'الفكرة العامة',overview:'يجمع التشفير الهجين بين كفاءة خوارزمية متماثلة في معالجة البيانات، واستخدام خوارزمية غير متماثلة لحماية مفتاح التشفير. يشرح هذا العرض المبدأ العام المرتبط بموضوع المشروع.','flow-aes':'AES · تشفير المحتوى','flow-rsa':'RSA · حماية المفتاح','flow-result':'محتوى محمي','roles-title':'دور كل تقنية','aes-title':'التشفير المتماثل','aes-desc':'يُستخدم AES لتشفير بيانات الفيديو بمفتاح متماثل. يناسب هذا النهج التعامل مع محتوى كبير الحجم.','rsa-title':'التشفير غير المتماثل','rsa-desc':'يمكن استخدام RSA لحماية مفتاح AES، بدلًا من تطبيق التشفير غير المتماثل على ملف الفيديو كاملًا.','workflow-title':'تسلسل الفكرة',step1:'تجهيز مفتاح تشفير متماثل للمحتوى.',step2:'استخدام AES لتشفير بيانات الفيديو.',step3:'حماية مفتاح AES باستخدام RSA وفق آلية تبادل مفاتيح مناسبة.',step4:'يستخدم الطرف المخوّل المفتاح المستعاد لفك تشفير المحتوى.','scope-title':'حدود هذا العرض',scope:'هذه الصفحة تشرح الفكرة العامة المستفادة من عنوان المشروع فقط. لم تُضف تفاصيل تنفيذ أو نتائج اختبارات أو صورًا أو مستودعًا برمجيًا لعدم توفرها ضمن الملفات المصدرية. ينبغي إضافة هذه المواد بعد مراجعة تقرير المشروع الأصلي.',contact:'التواصل'},
+      fr: {back:'← Retour au portfolio',kicker:'Projet de fin d’études · Master',title:'Chiffrement vidéo par une approche hybride AES-RSA',intro:'Le projet de fin d’études porte sur la protection des fichiers vidéo en combinant le chiffrement symétrique AES et le chiffrement asymétrique RSA dans une approche hybride.',tag:'Cryptographie et sécurité', 'overview-title':'Vue d’ensemble',overview:'Le chiffrement hybride associe l’efficacité d’un algorithme symétrique pour traiter les données et l’utilisation d’un algorithme asymétrique pour protéger la clé de chiffrement. Cette page présente le principe général lié au sujet du projet.','flow-aes':'AES · Chiffrement du contenu','flow-rsa':'RSA · Protection de la clé','flow-result':'Contenu protégé','roles-title':'Rôle de chaque technologie','aes-title':'Chiffrement symétrique','aes-desc':'AES chiffre les données vidéo à l’aide d’une clé symétrique. Cette approche convient au traitement de contenus volumineux.','rsa-title':'Chiffrement asymétrique','rsa-desc':'RSA peut servir à protéger la clé AES, plutôt qu’à chiffrer l’intégralité du fichier vidéo.','workflow-title':'Principe de fonctionnement',step1:'Préparer une clé de chiffrement symétrique pour le contenu.',step2:'Utiliser AES pour chiffrer les données vidéo.',step3:'Protéger la clé AES avec RSA selon un mécanisme d’échange de clés adapté.',step4:'Le destinataire autorisé utilise la clé récupérée pour déchiffrer le contenu.','scope-title':'Portée de cette présentation',scope:'Cette page explique uniquement le principe général suggéré par le titre du projet. Aucun détail d’implémentation, résultat de test, image ou dépôt logiciel n’a été ajouté, car ces éléments ne figurent pas dans les fichiers source disponibles. Ils devront être complétés après consultation du rapport original.',contact:'Contact'},
+      en: {back:'← Back to portfolio',kicker:'Master’s graduation project',title:'Video encryption using a hybrid AES-RSA approach',intro:'The graduation project concerns video-file protection by combining symmetric AES encryption and asymmetric RSA encryption in a hybrid approach.',tag:'Cryptography & information security','overview-title':'Overview',overview:'Hybrid encryption combines the efficiency of a symmetric algorithm for processing data with an asymmetric algorithm to protect the encryption key. This page explains the general concept associated with the project topic.','flow-aes':'AES · Content encryption','flow-rsa':'RSA · Key protection','flow-result':'Protected content','roles-title':'Role of each technology','aes-title':'Symmetric encryption','aes-desc':'AES encrypts video data using a symmetric key. This approach is suitable for handling large content files.','rsa-title':'Asymmetric encryption','rsa-desc':'RSA can be used to protect the AES key rather than encrypting the entire video file.','workflow-title':'Conceptual workflow',step1:'Prepare a symmetric encryption key for the content.',step2:'Use AES to encrypt the video data.',step3:'Protect the AES key with RSA using an appropriate key-exchange mechanism.',step4:'The authorized recipient uses the recovered key to decrypt the content.','scope-title':'Scope of this page',scope:'This page explains only the general concept suggested by the project title. No implementation details, test results, screenshots or source-code repository were added because they were not available in the supplied source files. Those materials should be added after reviewing the original project report.',contact:'Contact'}
+    };
+    function setLang(lang) {
+      const d = dict[lang] || dict.ar;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.title = d.title + ' | Mohamed Bengrira';
+      document.querySelectorAll('[data-i18n]').forEach(el => { const k=el.dataset.i18n; if (d[k]) el.textContent=d[k]; });
+      document.querySelectorAll('[data-lang]').forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.lang===lang)));
+      try { localStorage.setItem('mb-language', lang); } catch (_) {}
+    }
+    document.querySelectorAll('[data-lang]').forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+    let initial='ar'; try { const saved=localStorage.getItem('mb-language'); if(dict[saved]) initial=saved; } catch (_) {}
+    setLang(initial); document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>

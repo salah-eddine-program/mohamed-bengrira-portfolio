@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/sitemap.xml

@@ -9,6 +9,7 @@
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="dark light">
   <link rel="canonical" href="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/">
+  <meta name="keywords" content="Mohamed Bengrira, réseaux, télécommunications, Cisco, Windows Server, Active Directory, sécurité informatique">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mohamed Bengrira | Réseaux & Télécommunications">
   <meta property="og:description" content="Portfolio professionnel de Mohamed Bengrira — Réseaux, systèmes et sécurité informatique.">
@@ -17,6 +18,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mohamed Bengrira | Réseaux & Télécommunications">
   <meta name="twitter:description" content="Portfolio professionnel — Réseaux, systèmes et sécurité informatique.">
+  <meta name="twitter:image" content="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/assets/images/mohamed-portrait.webp">
+  <meta name="twitter:image:alt" content="Portrait professionnel de Mohamed Bengrira">
+  <meta property="og:site_name" content="Mohamed Bengrira — Portfolio">
   <meta property="og:image" content="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/assets/images/mohamed-portrait.webp">
   <meta property="og:image:alt" content="Portrait of Mohamed Bengrira">
   <title>محمد بن قريرة | الشبكات والاتصالات</title>
@@ -24,6 +28,35 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohamed Bengrira",
+    "url": "https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/",
+    "image": "https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/assets/images/mohamed-portrait.webp",
+    "email": "mohamedbengrira207@gmail.com",
+    "telephone": "+213776021980",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sidi Bel Abbès",
+      "addressCountry": "DZ"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Université Djilali Liabès"
+    },
+    "knowsAbout": [
+      "Computer networking",
+      "Cisco networking",
+      "Windows Server",
+      "Active Directory",
+      "Network security",
+      "AES and RSA encryption"
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -73,6 +106,8 @@
         <a class="nav-link" href="#experience"><svg><use href="#i-briefcase"/></svg><span data-i18n="nav-experience">خبراتي</span></a>
         <a class="nav-link" href="#education"><svg><use href="#i-graduation"/></svg><span data-i18n="nav-education">تكويني</span></a>
         <a class="nav-link" href="#projects"><svg><use href="#i-code"/></svg><span data-i18n="nav-projects">مشروعي</span></a>
+        <a class="nav-link" href="#certifications"><svg><use href="#i-graduation"/></svg><span data-i18n="nav-certifications">الشهادات</span></a>
+        <a class="nav-link" href="#lab"><svg><use href="#i-server"/></svg><span data-i18n="nav-lab">المختبر</span></a>
         <a class="nav-link" href="#contact"><svg><use href="#i-mail"/></svg><span data-i18n="nav-contact">تواصل معي</span></a>
       </nav>
 
@@ -221,12 +256,48 @@
       </div>
     </section>
 
+    <section class="section section-muted section-anchor" id="certifications">
+      <div class="container">
+        <div class="section-heading"><span class="heading-icon"><svg><use href="#i-graduation"/></svg></span><div><p class="eyebrow" data-i18n="certifications-eyebrow">التطوير المهني</p><h2 data-i18n="certifications-title">الشهادات والتكوينات</h2></div></div>
+        <div class="certification-panel card-surface">
+          <div class="certification-mark"><svg><use href="#i-check"/></svg></div>
+          <div class="certification-copy">
+            <span class="certification-status" data-i18n="ccna-status">قيد التحضير</span>
+            <h3>CCNA</h3>
+            <p data-i18n="ccna-description">التحضير لشهادة Cisco Certified Network Associate ضمن مسار تطوير مهارات الشبكات.</p>
+          </div>
+          <p class="certification-footnote" data-i18n="certifications-honesty">لا تُعرض هنا أي شهادة مكتسبة ما لم تتوفر بياناتها للتحقق منها.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section project-section section-anchor" id="projects">
       <div class="container">
         <div class="section-heading"><span class="heading-icon"><svg><use href="#i-code"/></svg></span><div><p class="eyebrow" data-i18n="section-projects-eyebrow">عمل أكاديمي</p><h2 data-i18n="section-projects">مشروع التخرج</h2></div></div>
         <article class="project-card card-surface">
           <div class="project-icon"><svg><use href="#i-shield"/></svg></div>
           <div class="project-content"><span class="project-type" data-i18n="project-type">مشروع نهاية الدراسة · ماستر</span><h3 data-i18n="project-title">تشفير الفيديو باستخدام تقنية هجينة AES-RSA</h3><p data-i18n="project-description">مشروع نهاية الدراسة في تخصص الشبكات والاتصالات، تناول استخدام تقنية تشفير هجينة تجمع بين AES وRSA لحماية ملفات الفيديو.</p><div class="project-tags"><span>AES</span><span>RSA</span><span data-i18n="project-tag-security">التشفير وأمن المعلومات</span></div>
+            
+            <details class="project-details">
+              <summary data-i18n="project-details-label">كيف تعمل الفكرة الهجينة؟</summary>
+              <div class="project-details-body">
+                <p class="project-details-intro" data-i18n="project-details-intro">توضيح للمبدأ العام للتشفير الهجين، وليس وصفًا تفصيليًا لتنفيذ المشروع.</p>
+                <div class="project-detail-grid">
+                  <div class="project-detail">
+                    <span class="project-detail-index">01</span>
+                    <div><h4 data-i18n="project-aes-title">AES — تشفير الفيديو</h4><p data-i18n="project-aes-desc">يُستخدم AES لتشفير محتوى الفيديو بمفتاح متماثل، وهو مناسب لمعالجة كميات كبيرة من البيانات.</p></div>
+                  </div>
+                  <div class="project-detail">
+                    <span class="project-detail-index">02</span>
+                    <div><h4 data-i18n="project-rsa-title">RSA — حماية المفتاح</h4><p data-i18n="project-rsa-desc">يُستخدم RSA لحماية مفتاح AES، بدلًا من تشفير ملف الفيديو كاملًا باستخدام التشفير غير المتماثل.</p></div>
+                  </div>
+                </div>
+                <p class="project-details-note" data-i18n="project-workflow-desc">يستعيد الطرف المخوّل مفتاح AES بطريقة آمنة، ثم يستخدمه لفك تشفير محتوى الفيديو.</p>
+              </div>
+            </details>
+
+            <a class="button button-primary project-detail-link" href="projects/aes-rsa.html"><svg><use href="#i-external"/></svg><span data-i18n="project-details-link">عرض دراسة المشروع</span></a>
+
             <div class="project-flow" aria-label="Hybrid encryption concept">
               <div class="flow-step"><b>AES</b><small data-i18n="flow-aes">تشفير محتوى الفيديو</small></div>
               <span class="flow-arrow" aria-hidden="true">←</span>
@@ -240,6 +311,35 @@
       </div>
     </section>
 
+
+    <section class="section section-muted section-anchor" id="lab">
+      <div class="container">
+        <div class="section-heading"><span class="heading-icon"><svg><use href="#i-server"/></svg></span><div><p class="eyebrow" data-i18n="lab-eyebrow">تطبيق وتعلّم</p><h2 data-i18n="lab-title">المختبر التقني</h2></div></div>
+        <p class="section-intro" data-i18n="lab-intro">مسارات مختبر مقترحة لتوثيق التجارب العملية بالصور والإعدادات والنتائج بعد تنفيذها.</p>
+        <div class="lab-grid">
+          <article class="lab-card card-surface">
+            <div class="lab-card-top"><span class="lab-icon"><svg><use href="#i-network"/></svg></span><span class="lab-status" data-i18n="lab-blueprint">مخطط تجربة</span></div>
+            <h3 data-i18n="lab-network-title">تصميم شبكة مؤسساتية</h3>
+            <p data-i18n="lab-network-desc">مسار مقترح لدراسة تقسيم الشبكات إلى VLAN، وخطة العنونة، والتوجيه، واختبار الاتصال باستخدام محاكي شبكات.</p>
+            <div class="project-tags"><span>Cisco Packet Tracer</span><span>VLAN</span><span>Routing</span></div>
+          </article>
+          <article class="lab-card card-surface">
+            <div class="lab-card-top"><span class="lab-icon"><svg><use href="#i-server"/></svg></span><span class="lab-status" data-i18n="lab-blueprint">مخطط تجربة</span></div>
+            <h3 data-i18n="lab-server-title">إدارة Windows Server</h3>
+            <p data-i18n="lab-server-desc">مسار مقترح لبناء بيئة دليل نشط تجريبية، وتنظيم المستخدمين والمجموعات والوحدات التنظيمية وسياسات المجموعة.</p>
+            <div class="project-tags"><span>Windows Server</span><span>Active Directory</span><span>GPO</span></div>
+          </article>
+          <article class="lab-card card-surface">
+            <div class="lab-card-top"><span class="lab-icon"><svg><use href="#i-shield"/></svg></span><span class="lab-status" data-i18n="lab-blueprint">مخطط تجربة</span></div>
+            <h3 data-i18n="lab-monitor-title">مراقبة الشبكات</h3>
+            <p data-i18n="lab-monitor-desc">مسار مقترح لتجربة متابعة توافر الأجهزة وقياسات الاتصال والتنبيهات، ثم توثيق لوحة المراقبة والنتائج.</p>
+            <div class="project-tags"><span>Monitoring</span><span>Availability</span><span>Alerts</span></div>
+          </article>
+        </div>
+        <p class="lab-disclaimer" data-i18n="lab-disclaimer">هذه بطاقات تخطيط لمختبرات مقترحة وليست ادعاءً بأن التجارب أُنجزت بالفعل. ستتحول إلى دراسات حالة بعد تنفيذها وإضافة الأدلة والنتائج.</p>
+      </div>
+    </section>
+
     <section class="section container languages-section">
       <div class="section-heading"><span class="heading-icon"><svg><use href="#i-globe"/></svg></span><div><p class="eyebrow" data-i18n="section-languages-eyebrow">التواصل</p><h2 data-i18n="section-languages">اللغات</h2></div></div>
       <div class="language-levels" id="languageLevels"></div>
@@ -247,8 +347,28 @@
 
     <section class="contact-cta section-anchor" id="contact">
       <div class="container cta-inner">
-        <div class="cta-copy"><p class="eyebrow" data-i18n="cta-eyebrow">هل لديك فرصة مناسبة؟</p><h2 data-i18n="cta-title">لنتواصل ونتحدث عن فرص التعاون</h2><p data-i18n="cta-description">أنا منفتح على فرص العمل في مجال إدارة الشبكات والأنظمة، وعلى التواصل المهني وتبادل الخبرات.</p></div>
-        <div class="cta-actions"><a class="button button-primary" href="mailto:mohamedbengrira207@gmail.com?subject=Professional%20opportunity"><svg><use href="#i-mail"/></svg><span data-i18n="send-email">إرسال بريد إلكتروني</span></a><a class="button button-whatsapp" href="https://wa.me/213776021980" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg><span data-i18n="message-whatsapp">مراسلة عبر واتساب</span></a><button class="button button-copy" id="copyEmailBtn" type="button"><svg><use href="#i-copy"/></svg><span data-i18n="copy-email">نسخ البريد</span></button><span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span></div>
+        <div class="cta-main">
+          <div class="cta-copy"><p class="eyebrow" data-i18n="cta-eyebrow">هل لديك فرصة مناسبة؟</p><h2 data-i18n="cta-title">لنتواصل ونتحدث عن فرص التعاون</h2><p data-i18n="cta-description">أنا منفتح على فرص العمل في مجال إدارة الشبكات والأنظمة، وعلى التواصل المهني وتبادل الخبرات.</p></div>
+          <div class="cta-actions"><a class="button button-primary" href="mailto:mohamedbengrira207@gmail.com?subject=Professional%20opportunity"><svg><use href="#i-mail"/></svg><span data-i18n="send-email">إرسال بريد إلكتروني</span></a><a class="button button-whatsapp" href="https://wa.me/213776021980" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg><span data-i18n="message-whatsapp">مراسلة عبر واتساب</span></a><button class="button button-copy" id="copyEmailBtn" type="button"><svg><use href="#i-copy"/></svg><span data-i18n="copy-email">نسخ البريد</span></button><span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span></div>
+        </div>
+        <div class="contact-tools">
+          <form class="contact-form card-surface" id="contactForm">
+            <h3 data-i18n="form-title">أرسل رسالة</h3>
+            <label for="contactName" data-i18n="form-name">الاسم</label>
+            <input id="contactName" name="name" type="text" autocomplete="name" required maxlength="80" data-i18n-placeholder="form-name-placeholder" placeholder="اسمك الكامل">
+            <label for="contactEmail" data-i18n="form-email">البريد الإلكتروني</label>
+            <input id="contactEmail" name="email" type="email" autocomplete="email" required maxlength="120" data-i18n-placeholder="form-email-placeholder" placeholder="name@example.com">
+            <label for="contactMessage" data-i18n="form-message">الرسالة</label>
+            <textarea id="contactMessage" name="message" rows="4" required maxlength="3000" data-i18n-placeholder="form-message-placeholder" placeholder="اكتب رسالتك هنا..."></textarea>
+            <button class="button button-primary" type="submit"><svg><use href="#i-mail"/></svg><span data-i18n="form-submit">متابعة عبر البريد</span></button>
+            <p class="form-note" data-i18n="form-note">يفتح هذا النموذج تطبيق البريد الإلكتروني لديك؛ لا تُرسل الرسائل إلى خادم الموقع ولا تُخزّن فيه.</p>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+          <a class="portfolio-qr card-surface" href="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/" target="_blank" rel="noopener">
+            <img src="assets/images/portfolio-qr.png" alt="QR code linking to the portfolio" loading="lazy">
+            <span><b data-i18n="qr-title">افتح الموقع على هاتفك</b><small data-i18n="qr-description">امسح رمز QR لزيارة ملف الأعمال.</small></span>
+          </a>
+        </div>
       </div>
     </section>
   </main>

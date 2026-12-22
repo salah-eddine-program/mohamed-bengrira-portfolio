@@ -1,6 +1,7 @@
 const translations = {
   ar: {
     title: "محمد بن قريرة | الشبكات والاتصالات",
+    metaDescription: "محمد بن قريرة — ماستر في الشبكات والاتصالات. تعرّف على مساره الأكاديمي ومهاراته في الشبكات والأنظمة وأمن المعلومات ومشروع تخرجه.",
     skip: "تجاوز إلى المحتوى",
     "menu-label": "فتح القائمة", "menu-close": "إغلاق القائمة", "language-label": "اختيار اللغة",
     "nav-label": "التنقل الرئيسي", "hero-tags-label": "مجالات التركيز", "portrait-label": "صورة محمد بن قريرة",
@@ -34,7 +35,45 @@ const translations = {
     "section-projects-eyebrow": "عمل أكاديمي", "section-projects": "مشروع التخرج",
     "project-type": "مشروع نهاية الدراسة · ماستر", "project-title": "تشفير الفيديو باستخدام تقنية هجينة AES-RSA",
     "project-description": "مشروع نهاية الدراسة في تخصص الشبكات والاتصالات، تناول استخدام تقنية تشفير هجينة تجمع بين AES وRSA لحماية ملفات الفيديو.",
-    "project-tag-security": "التشفير وأمن المعلومات",
+        "project-details-label": "كيف تعمل الفكرة الهجينة؟",
+    "project-details-intro": "توضيح للمبدأ العام للتشفير الهجين، وليس وصفًا تفصيليًا لتنفيذ المشروع.",
+    "project-aes-title": "AES — تشفير الفيديو",
+    "project-aes-desc": "يُستخدم AES لتشفير محتوى الفيديو بمفتاح متماثل، وهو مناسب لمعالجة كميات كبيرة من البيانات.",
+    "project-rsa-title": "RSA — حماية المفتاح",
+    "project-rsa-desc": "يُستخدم RSA لحماية مفتاح AES، بدلًا من تشفير ملف الفيديو كاملًا باستخدام التشفير غير المتماثل.",
+    "project-workflow-desc": "يستعيد الطرف المخوّل مفتاح AES بطريقة آمنة، ثم يستخدمه لفك تشفير محتوى الفيديو.",
+"project-tag-security": "التشفير وأمن المعلومات",
+    "nav-certifications": "الشهادات",
+    "nav-lab": "المختبر",
+    "certifications-eyebrow": "التطوير المهني",
+    "certifications-title": "الشهادات والتكوينات",
+    "ccna-status": "قيد التحضير",
+    "ccna-description": "التحضير لشهادة Cisco Certified Network Associate ضمن مسار تطوير مهارات الشبكات.",
+    "certifications-honesty": "لا تُعرض هنا أي شهادة مكتسبة ما لم تتوفر بياناتها للتحقق منها.",
+    "project-details-link": "عرض دراسة المشروع",
+    "lab-eyebrow": "تطبيق وتعلّم",
+    "lab-title": "المختبر التقني",
+    "lab-intro": "مسارات مختبر مقترحة لتوثيق التجارب العملية بالصور والإعدادات والنتائج بعد تنفيذها.",
+    "lab-blueprint": "مخطط تجربة",
+    "lab-network-title": "تصميم شبكة مؤسساتية",
+    "lab-network-desc": "مسار مقترح لدراسة تقسيم الشبكات إلى VLAN، وخطة العنونة، والتوجيه، واختبار الاتصال باستخدام محاكي شبكات.",
+    "lab-server-title": "إدارة Windows Server",
+    "lab-server-desc": "مسار مقترح لبناء بيئة دليل نشط تجريبية، وتنظيم المستخدمين والمجموعات والوحدات التنظيمية وسياسات المجموعة.",
+    "lab-monitor-title": "مراقبة الشبكات",
+    "lab-monitor-desc": "مسار مقترح لتجربة متابعة توافر الأجهزة وقياسات الاتصال والتنبيهات، ثم توثيق لوحة المراقبة والنتائج.",
+    "lab-disclaimer": "هذه بطاقات تخطيط لمختبرات مقترحة وليست ادعاءً بأن التجارب أُنجزت بالفعل. ستتحول إلى دراسات حالة بعد تنفيذها وإضافة الأدلة والنتائج.",
+    "form-title": "أرسل رسالة",
+    "form-name": "الاسم",
+    "form-name-placeholder": "اسمك الكامل",
+    "form-email": "البريد الإلكتروني",
+    "form-email-placeholder": "name@example.com",
+    "form-message": "الرسالة",
+    "form-message-placeholder": "اكتب رسالتك هنا...",
+    "form-submit": "متابعة عبر البريد",
+    "form-note": "يفتح هذا النموذج تطبيق البريد الإلكتروني لديك؛ لا تُرسل الرسائل إلى خادم الموقع ولا تُخزّن فيه.",
+    "form-feedback": "سيتم فتح تطبيق البريد لإكمال إرسال رسالتك.",
+    "qr-title": "افتح الموقع على هاتفك",
+    "qr-description": "امسح رمز QR لزيارة ملف الأعمال.",
     "section-languages-eyebrow": "التواصل", "section-languages": "اللغات",
     "cta-eyebrow": "هل لديك فرصة مناسبة؟", "cta-title": "لنتواصل ونتحدث عن فرص التعاون",
     "cta-description": "أنا منفتح على فرص العمل في مجال إدارة الشبكات والأنظمة، وعلى التواصل المهني وتبادل الخبرات.",
@@ -66,6 +105,7 @@ const translations = {
   },
   fr: {
     title: "Mohamed Bengrira | Réseaux & Télécommunications",
+    metaDescription: "Mohamed Bengrira — Master en Réseaux et Télécommunications. Découvrez son parcours académique, ses compétences en réseaux, systèmes et sécurité informatique, ainsi que son projet de fin d’études.",
     skip: "Aller au contenu",
     "menu-label": "Ouvrir le menu", "menu-close": "Fermer le menu", "language-label": "Choisir la langue",
     "nav-label": "Navigation principale", "hero-tags-label": "Domaines de spécialité", "portrait-label": "Portrait de Mohamed Bengrira",
@@ -99,7 +139,45 @@ const translations = {
     "section-projects-eyebrow": "Travail académique", "section-projects": "Projet de fin d'études",
     "project-type": "Projet de fin d'études · Master", "project-title": "Chiffrement vidéo par une technique hybride AES-RSA",
     "project-description": "Projet de fin d'études en Réseaux et Télécommunications portant sur l'utilisation d'une technique de chiffrement hybride combinant AES et RSA pour la protection de fichiers vidéo.",
-    "project-tag-security": "Cryptographie & sécurité",
+        "project-details-label": "Comment fonctionne le principe hybride ?",
+    "project-details-intro": "Une explication du principe général du chiffrement hybride, et non une description détaillée de la mise en œuvre du projet.",
+    "project-aes-title": "AES — Chiffrement vidéo",
+    "project-aes-desc": "AES chiffre le contenu vidéo à l’aide d’une clé symétrique, une approche adaptée au traitement de grands volumes de données.",
+    "project-rsa-title": "RSA — Protection de la clé",
+    "project-rsa-desc": "RSA sert à protéger la clé AES, plutôt qu’à chiffrer l’intégralité du fichier vidéo avec un algorithme asymétrique.",
+    "project-workflow-desc": "Le destinataire autorisé récupère la clé AES de manière sécurisée, puis l’utilise pour déchiffrer le contenu vidéo.",
+"project-tag-security": "Cryptographie & sécurité",
+    "nav-certifications": "Certifications",
+    "nav-lab": "Laboratoire",
+    "certifications-eyebrow": "Développement professionnel",
+    "certifications-title": "Certifications et formations",
+    "ccna-status": "En préparation",
+    "ccna-description": "Préparation à la certification Cisco Certified Network Associate dans le cadre du développement des compétences réseau.",
+    "certifications-honesty": "Aucune certification obtenue n’est affichée sans information vérifiable.",
+    "project-details-link": "Voir l’étude du projet",
+    "lab-eyebrow": "Pratique et apprentissage",
+    "lab-title": "Laboratoire technique",
+    "lab-intro": "Parcours de laboratoire proposés pour documenter les essais pratiques avec leurs images, configurations et résultats après réalisation.",
+    "lab-blueprint": "Plan de laboratoire",
+    "lab-network-title": "Conception d’un réseau d’entreprise",
+    "lab-network-desc": "Parcours proposé pour étudier les VLAN, le plan d’adressage, le routage et les tests de connectivité avec un simulateur réseau.",
+    "lab-server-title": "Administration Windows Server",
+    "lab-server-desc": "Parcours proposé pour créer un environnement Active Directory de test et organiser utilisateurs, groupes, unités organisationnelles et stratégies de groupe.",
+    "lab-monitor-title": "Supervision réseau",
+    "lab-monitor-desc": "Parcours proposé pour expérimenter le suivi de disponibilité des équipements, les mesures de connectivité et les alertes, puis documenter les résultats.",
+    "lab-disclaimer": "Ces cartes sont des plans de laboratoires proposés et ne prétendent pas que les essais ont déjà été réalisés. Elles deviendront des études de cas après leur exécution et l’ajout de preuves et de résultats.",
+    "form-title": "Envoyer un message",
+    "form-name": "Nom",
+    "form-name-placeholder": "Votre nom complet",
+    "form-email": "Adresse e-mail",
+    "form-email-placeholder": "nom@exemple.com",
+    "form-message": "Message",
+    "form-message-placeholder": "Écrivez votre message ici...",
+    "form-submit": "Continuer par e-mail",
+    "form-note": "Ce formulaire ouvre votre application de messagerie ; aucun message n’est envoyé à un serveur ni stocké sur ce site.",
+    "form-feedback": "Votre application de messagerie va s’ouvrir pour terminer l’envoi.",
+    "qr-title": "Ouvrir le portfolio sur téléphone",
+    "qr-description": "Scannez le QR code pour consulter le portfolio.",
     "section-languages-eyebrow": "Communication", "section-languages": "Langues",
     "cta-eyebrow": "Une opportunité à proposer ?", "cta-title": "Échangeons sur vos besoins et les possibilités de collaboration",
     "cta-description": "Je suis ouvert aux opportunités en administration réseaux et systèmes, aux échanges professionnels et au partage d'expérience.",
@@ -131,6 +209,7 @@ const translations = {
   },
   en: {
     title: "Mohamed Bengrira | Networks & Telecommunications",
+    metaDescription: "Mohamed Bengrira — Master’s graduate in Networks and Telecommunications. Explore his academic background, networking, systems and information-security knowledge, and graduation project.",
     skip: "Skip to content",
     "menu-label": "Open menu", "menu-close": "Close menu", "language-label": "Choose language",
     "nav-label": "Main navigation", "hero-tags-label": "Areas of focus", "portrait-label": "Portrait of Mohamed Bengrira",
@@ -164,7 +243,45 @@ const translations = {
     "section-projects-eyebrow": "Academic work", "section-projects": "Graduation project",
     "project-type": "Master's graduation project", "project-title": "Video encryption using a hybrid AES-RSA technique",
     "project-description": "A graduation project in Networks and Telecommunications exploring a hybrid encryption approach combining AES and RSA to protect video files.",
-    "project-tag-security": "Cryptography & security",
+        "project-details-label": "How does the hybrid approach work?",
+    "project-details-intro": "A general explanation of the hybrid-encryption concept, not a detailed description of the project implementation.",
+    "project-aes-title": "AES — Video encryption",
+    "project-aes-desc": "AES encrypts video content with a symmetric key, making it suitable for processing large amounts of data.",
+    "project-rsa-title": "RSA — Key protection",
+    "project-rsa-desc": "RSA is used to protect the AES key rather than encrypting the entire video file with an asymmetric algorithm.",
+    "project-workflow-desc": "The authorized recipient securely obtains the AES key and then uses it to decrypt the video content.",
+"project-tag-security": "Cryptography & security",
+    "nav-certifications": "Certifications",
+    "nav-lab": "Technical lab",
+    "certifications-eyebrow": "Professional development",
+    "certifications-title": "Certifications & training",
+    "ccna-status": "In preparation",
+    "ccna-description": "Preparing for the Cisco Certified Network Associate certification as part of ongoing networking skills development.",
+    "certifications-honesty": "No earned certification is listed here unless its details can be verified.",
+    "project-details-link": "View project case study",
+    "lab-eyebrow": "Practice & learning",
+    "lab-title": "Technical lab",
+    "lab-intro": "Suggested lab tracks for documenting practical exercises with screenshots, configurations and results after they are completed.",
+    "lab-blueprint": "Lab blueprint",
+    "lab-network-title": "Enterprise network design",
+    "lab-network-desc": "A proposed track for studying VLAN segmentation, IP addressing, routing and connectivity tests with a network simulator.",
+    "lab-server-title": "Windows Server administration",
+    "lab-server-desc": "A proposed track for building a test Active Directory environment and organizing users, groups, organizational units and group policies.",
+    "lab-monitor-title": "Network monitoring",
+    "lab-monitor-desc": "A proposed track for testing device availability, connectivity measurements and alerts, then documenting the dashboard and findings.",
+    "lab-disclaimer": "These cards are proposed lab plans, not claims that the exercises have already been completed. They can become case studies after implementation and the addition of evidence and results.",
+    "form-title": "Send a message",
+    "form-name": "Name",
+    "form-name-placeholder": "Your full name",
+    "form-email": "Email address",
+    "form-email-placeholder": "name@example.com",
+    "form-message": "Message",
+    "form-message-placeholder": "Write your message here...",
+    "form-submit": "Continue by email",
+    "form-note": "This form opens your email application; messages are not sent to or stored on a website server.",
+    "form-feedback": "Your email application will open so you can complete the message.",
+    "qr-title": "Open the portfolio on your phone",
+    "qr-description": "Scan the QR code to visit the portfolio.",
     "section-languages-eyebrow": "Communication", "section-languages": "Languages",
     "cta-eyebrow": "Have a relevant opportunity?", "cta-title": "Let's connect and discuss potential collaboration",
     "cta-description": "I am open to opportunities in network and systems administration, professional networking and knowledge sharing.",
@@ -254,6 +371,20 @@ function applyTranslations(language) {
   document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
   document.body.dir = language === 'ar' ? 'rtl' : 'ltr';
   document.title = dictionary.title;
+  const descriptionMeta = $('meta[name="description"]');
+  if (descriptionMeta && dictionary.metaDescription) {
+    descriptionMeta.setAttribute('content', dictionary.metaDescription);
+  }
+  const socialMeta = [
+    ['meta[property="og:title"]', dictionary.title],
+    ['meta[property="og:description"]', dictionary.metaDescription],
+    ['meta[name="twitter:title"]', dictionary.title],
+    ['meta[name="twitter:description"]', dictionary.metaDescription]
+  ];
+  socialMeta.forEach(([selector, value]) => {
+    const element = $(selector);
+    if (element && value) element.setAttribute('content', value);
+  });
   $$('[data-i18n]').forEach((element) => {
     const key = element.dataset.i18n;
     if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
@@ -266,6 +397,10 @@ function applyTranslations(language) {
       element.setAttribute('aria-label', dictionary[key]);
       if (element.hasAttribute('title')) element.setAttribute('title', dictionary[key]);
     }
+  });
+  $$('[data-i18n-placeholder]').forEach((element) => {
+    const key = element.dataset.i18nPlaceholder;
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) element.setAttribute('placeholder', dictionary[key]);
   });
   updateLanguagePicker(language);
   renderSkills(dictionary.skills);
@@ -350,7 +485,7 @@ document.addEventListener('click', (event) => {
 });
 
 // Active section indicator.
-const sections = ['home', 'about', 'skills', 'experience', 'education', 'projects', 'contact']
+const sections = ['home', 'about', 'skills', 'experience', 'education', 'certifications', 'projects', 'lab', 'contact']
   .map(id => document.getElementById(id)).filter(Boolean);
 if ('IntersectionObserver' in window) {
   const sectionObserver = new IntersectionObserver((entries) => {
@@ -434,3 +569,24 @@ copyEmailBtn.addEventListener('click', async () => {
 });
 
 $('#currentYear').textContent = new Date().getFullYear();
+
+// Contact form uses the visitor's configured email application; it has no backend.
+const contactForm = $('#contactForm');
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!contactForm.reportValidity()) return;
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
+    const mailto = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
+    const feedback = $('#formFeedback');
+    const dictionary = translations[document.documentElement.lang] || translations.ar;
+    if (feedback) feedback.textContent = dictionary['form-feedback'];
+    window.location.href = mailto;
+  });
+}
+
