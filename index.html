@@ -4,12 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070d16">
-  <meta name="description" content="Mohamed Bengrira — Master en Réseaux et Télécommunications. Administration réseaux et systèmes, Cisco, Windows Server et sécurité réseau.">
+  <meta name="description" content="Mohamed Bengrira — Master en Réseaux et Télécommunications. Découvrez son parcours, ses compétences en réseaux, systèmes et sécurité informatique, ainsi que son projet de fin d’études.">
   <meta name="author" content="Mohamed Bengrira">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mohamed Bengrira | Réseaux & Télécommunications">
   <meta property="og:description" content="Portfolio professionnel de Mohamed Bengrira — Réseaux, systèmes et sécurité informatique.">
-  <meta property="og:image" content="assets/images/mohamed-portrait.webp">
+  <meta property="og:url" content="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/">
+  <meta property="og:locale" content="ar_DZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohamed Bengrira | Réseaux & Télécommunications">
+  <meta name="twitter:description" content="Portfolio professionnel — Réseaux, systèmes et sécurité informatique.">
+  <meta property="og:image" content="https://salah-eddine-program.github.io/mohamed-bengrira-portfolio/assets/images/mohamed-portrait.webp">
+  <meta property="og:image:alt" content="Portrait of Mohamed Bengrira">
   <title>محمد بن قريرة | الشبكات والاتصالات</title>
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,6 +44,9 @@
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5 9 9 0 1 0 20.5 14.2Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
 <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
@@ -43,17 +55,18 @@
   </svg>
 
   <header class="site-header" id="top">
+    <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
     <div class="header-inner container">
       <a class="brand" href="#home" aria-label="Mohamed Bengrira — Home">
         <span class="brand-mark"><span>MB</span><i></i></span>
         <span class="brand-name">Mohamed <b>Bengrira</b><small data-i18n="brand-subtitle">الشبكات والاتصالات</small></span>
       </a>
 
-      <button class="menu-toggle icon-button" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <button class="menu-toggle icon-button" id="menuToggle" type="button" data-i18n-aria="menu-label" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false">
         <svg><use href="#i-menu"/></svg>
       </button>
 
-      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <nav class="main-nav" id="mainNav" data-i18n-aria="nav-label" aria-label="Main navigation">
         <a class="nav-link active" href="#home"><svg><use href="#i-home"/></svg><span data-i18n="nav-home">الرئيسية</span></a>
         <a class="nav-link" href="#about"><svg><use href="#i-user"/></svg><span data-i18n="nav-about">نبذة عني</span></a>
         <a class="nav-link" href="#skills"><svg><use href="#i-network"/></svg><span data-i18n="nav-skills">مهاراتي</span></a>
@@ -64,9 +77,12 @@
       </nav>
 
       <div class="header-actions">
+        <button class="theme-toggle icon-button" id="themeToggle" type="button" data-i18n-aria="theme-light" aria-label="Switch to light theme" title="Switch to light theme">
+          <svg aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
         <div class="language-picker" id="languagePicker">
           <button class="language-trigger" id="languageTrigger" type="button"
-                  aria-label="Choose language" aria-haspopup="true" aria-expanded="false"
+                  data-i18n-aria="language-label" aria-label="Choose language" aria-haspopup="true" aria-expanded="false"
                   aria-controls="languageMenu">
             <span class="flag-icon flag-dz" aria-hidden="true">
               <svg viewBox="0 0 30 20" focusable="false">
@@ -122,24 +138,22 @@
           <h2 data-i18n="hero-title">ماستر في الشبكات والاتصالات</h2>
           <p class="hero-description" data-i18n="hero-summary">أهتم بإدارة الشبكات والأنظمة وأمن المعلومات، وأسعى إلى توظيف مهاراتي في بيئة مهنية تتيح لي التطور والمساهمة الفعالة.</p>
 
-          <div class="hero-tags" aria-label="Specialties">
+          <div class="hero-tags" data-i18n-aria="hero-tags-label" aria-label="Specialties">
             <span class="hero-tag"><svg><use href="#i-network"/></svg><b data-i18n="tag-network">شبكات Cisco</b><small>CCNA</small></span>
             <span class="hero-tag"><svg><use href="#i-server"/></svg><b>Windows Server</b><small>Active Directory</small></span>
             <span class="hero-tag"><svg><use href="#i-shield"/></svg><b data-i18n="tag-security">أمن الشبكات</b><small>AES / RSA</small></span>
           </div>
 
           <div class="hero-actions">
-            <a class="button button-primary"
-   href="assets/cv/CV_Mohamed_Bengrira_ATS.pdf"
-   target="_blank"
-   rel="noopener">#i-download"/></svg><span data-i18n="download-cv">تحميل السيرة الذاتية</span>
+            <a class="button button-primary" href="assets/cv/CV_Mohamed_Bengrira_ATS.pdf" target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="download-cv">تحميل السيرة الذاتية</span>
             </a>
             <a class="button button-outline" href="#contact"><svg><use href="#i-mail"/></svg><span data-i18n="contact-me">تواصل معي</span></a>
             <a class="round-link" href="#about" aria-label="Scroll to about"><svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
 
-        <div class="hero-visual" aria-label="Portrait of Mohamed Bengrira">
+        <div class="hero-visual" data-i18n-aria="portrait-label" aria-label="Portrait of Mohamed Bengrira">
           <div class="portrait-orbit orbit-one"></div>
           <div class="portrait-orbit orbit-two"></div>
           <div class="portrait-glow"></div>
@@ -152,7 +166,7 @@
       <div class="hero-bottom-line"></div>
     </section>
 
-    <section class="contact-strip container" aria-label="Contact information">
+    <section class="contact-strip container" data-i18n-aria="contact-strip-label" aria-label="Contact information">
       <a class="strip-item" href="https://maps.google.com/?q=Sidi+Bel+Abbes+Algeria" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span data-i18n="location">سيدي بلعباس، الجزائر</span></a>
       <a class="strip-item" href="tel:+213776021980"><svg><use href="#i-phone"/></svg><span dir="ltr">+213 7 76 02 19 80</span></a>
       <a class="strip-item email-item" href="mailto:mohamedbengrira207@gmail.com"><svg><use href="#i-mail"/></svg><span>mohamedbengrira207@gmail.com</span></a>
@@ -173,11 +187,16 @@
             <div class="fact"><span class="fact-icon"><svg><use href="#i-server"/></svg></span><b data-i18n="fact-2-title">إدارة الأنظمة</b><small>Windows Server & AD</small></div>
             <div class="fact"><span class="fact-icon"><svg><use href="#i-shield"/></svg></span><b data-i18n="fact-3-title">أمن المعلومات</b><small>AES / RSA</small></div>
           </div>
+          <div class="profile-highlights" data-i18n-aria="profile-highlights-label" aria-label="Profile highlights">
+            <span><b data-i18n="highlight-degree">ماستر</b><small data-i18n="highlight-degree-desc">الشبكات والاتصالات</small></span>
+            <span><b data-i18n="highlight-ccna">CCNA</b><small data-i18n="highlight-ccna-desc">قيد التحضير</small></span>
+            <span><b data-i18n="highlight-languages">3</b><small data-i18n="highlight-languages-desc">لغات للتواصل</small></span>
+          </div>
         </div>
         <aside class="about-contact card-surface">
           <div class="contact-card-row"><svg><use href="#i-pin"/></svg><div><small data-i18n="contact-location-label">الموقع</small><b data-i18n="location">سيدي بلعباس، الجزائر</b></div></div>
-          <div class="contact-card-row"><svg><use href="#i-phone"/></svg><div><small data-i18n="contact-phone-label">الهاتف</small><b dir="ltr">+213 7 76 02 19 80</b></div></div>
-          <div class="contact-card-row"><svg><use href="#i-mail"/></svg><div><small data-i18n="contact-email-label">البريد الإلكتروني</small><b>mohamedbengrira207@gmail.com</b></div></div>
+          <a class="contact-card-row contact-card-link" href="tel:+213776021980"><svg><use href="#i-phone"/></svg><div><small data-i18n="contact-phone-label">الهاتف</small><b dir="ltr">+213 7 76 02 19 80</b></div></a>
+          <a class="contact-card-row contact-card-link" href="mailto:mohamedbengrira207@gmail.com"><svg><use href="#i-mail"/></svg><div><small data-i18n="contact-email-label">البريد الإلكتروني</small><b>mohamedbengrira207@gmail.com</b></div></a>
           <div class="quote-box"><span>“</span><p data-i18n="quote">التعلم المستمر هو أساس الابتكار وبناء مستقبل أكثر اتصالًا.</p></div>
         </aside>
       </div>
@@ -207,7 +226,15 @@
         <div class="section-heading"><span class="heading-icon"><svg><use href="#i-code"/></svg></span><div><p class="eyebrow" data-i18n="section-projects-eyebrow">عمل أكاديمي</p><h2 data-i18n="section-projects">مشروع التخرج</h2></div></div>
         <article class="project-card card-surface">
           <div class="project-icon"><svg><use href="#i-shield"/></svg></div>
-          <div class="project-content"><span class="project-type" data-i18n="project-type">مشروع نهاية الدراسة · ماستر</span><h3 data-i18n="project-title">تشفير الفيديو باستخدام تقنية هجينة AES-RSA</h3><p data-i18n="project-description">مشروع نهاية الدراسة في تخصص الشبكات والاتصالات، تناول استخدام تقنية تشفير هجينة تجمع بين AES وRSA لحماية ملفات الفيديو.</p><div class="project-tags"><span>AES</span><span>RSA</span><span data-i18n="project-tag-security">التشفير وأمن المعلومات</span></div></div>
+          <div class="project-content"><span class="project-type" data-i18n="project-type">مشروع نهاية الدراسة · ماستر</span><h3 data-i18n="project-title">تشفير الفيديو باستخدام تقنية هجينة AES-RSA</h3><p data-i18n="project-description">مشروع نهاية الدراسة في تخصص الشبكات والاتصالات، تناول استخدام تقنية تشفير هجينة تجمع بين AES وRSA لحماية ملفات الفيديو.</p><div class="project-tags"><span>AES</span><span>RSA</span><span data-i18n="project-tag-security">التشفير وأمن المعلومات</span></div>
+            <div class="project-flow" aria-label="Hybrid encryption concept">
+              <div class="flow-step"><b>AES</b><small data-i18n="flow-aes">تشفير محتوى الفيديو</small></div>
+              <span class="flow-arrow" aria-hidden="true">←</span>
+              <div class="flow-step"><b>RSA</b><small data-i18n="flow-rsa">حماية مفتاح التشفير</small></div>
+              <span class="flow-arrow" aria-hidden="true">←</span>
+              <div class="flow-step"><b data-i18n="flow-result">ملف محمي</b><small data-i18n="flow-result-desc">نموذج تشفير هجين</small></div>
+            </div>
+          </div>
           <div class="project-decoration" aria-hidden="true"><span>01</span><span>0101</span><span>1010</span><span>01</span></div>
         </article>
       </div>
@@ -221,13 +248,13 @@
     <section class="contact-cta section-anchor" id="contact">
       <div class="container cta-inner">
         <div class="cta-copy"><p class="eyebrow" data-i18n="cta-eyebrow">هل لديك فرصة مناسبة؟</p><h2 data-i18n="cta-title">لنتواصل ونتحدث عن فرص التعاون</h2><p data-i18n="cta-description">أنا منفتح على فرص العمل في مجال إدارة الشبكات والأنظمة، وعلى التواصل المهني وتبادل الخبرات.</p></div>
-        <div class="cta-actions"><a class="button button-primary" href="mailto:mohamedbengrira207@gmail.com?subject=Professional%20opportunity"><svg><use href="#i-mail"/></svg><span data-i18n="send-email">إرسال بريد إلكتروني</span></a><a class="button button-whatsapp" href="https://wa.me/213776021980" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg><span data-i18n="message-whatsapp">مراسلة عبر واتساب</span></a></div>
+        <div class="cta-actions"><a class="button button-primary" href="mailto:mohamedbengrira207@gmail.com?subject=Professional%20opportunity"><svg><use href="#i-mail"/></svg><span data-i18n="send-email">إرسال بريد إلكتروني</span></a><a class="button button-whatsapp" href="https://wa.me/213776021980" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg><span data-i18n="message-whatsapp">مراسلة عبر واتساب</span></a><button class="button button-copy" id="copyEmailBtn" type="button"><svg><use href="#i-copy"/></svg><span data-i18n="copy-email">نسخ البريد</span></button><span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></span></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark"><span>MB</span><i></i></span><span class="brand-name">Mohamed <b>Bengrira</b><small data-i18n="brand-subtitle">الشبكات والاتصالات</small></span></a><p data-i18n="footer-motto">نبني اليوم حلولًا تدعم عالم الغد المتصل.</p><a class="back-top" href="#top" aria-label="Back to top">↑</a></div>
+    <div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark"><span>MB</span><i></i></span><span class="brand-name">Mohamed <b>Bengrira</b><small data-i18n="brand-subtitle">الشبكات والاتصالات</small></span></a><p data-i18n="footer-motto">نبني اليوم حلولًا تدعم عالم الغد المتصل.</p><a class="back-top" href="#top" data-i18n-aria="back-top-label" aria-label="Back to top">↑</a></div>
     <div class="container footer-bottom"><span>© <span id="currentYear"></span> Mohamed Bengrira. <span data-i18n="rights">جميع الحقوق محفوظة.</span></span><span data-i18n="footer-note">تم تصميم هذا الموقع للتعريف بالمسار المهني والأكاديمي.</span></div>
   </footer>
 

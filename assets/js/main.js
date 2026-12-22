@@ -2,6 +2,17 @@ const translations = {
   ar: {
     title: "محمد بن قريرة | الشبكات والاتصالات",
     skip: "تجاوز إلى المحتوى",
+    "menu-label": "فتح القائمة", "menu-close": "إغلاق القائمة", "language-label": "اختيار اللغة",
+    "nav-label": "التنقل الرئيسي", "hero-tags-label": "مجالات التركيز", "portrait-label": "صورة محمد بن قريرة",
+    "contact-strip-label": "بيانات الاتصال", "profile-highlights-label": "أبرز المعلومات المهنية",
+    "theme-light": "التبديل إلى الوضع النهاري", "theme-dark": "التبديل إلى الوضع الليلي",
+    "back-top-label": "العودة إلى الأعلى",
+    "highlight-degree": "ماستر", "highlight-degree-desc": "الشبكات والاتصالات",
+    "highlight-ccna": "CCNA", "highlight-ccna-desc": "قيد التحضير",
+    "highlight-languages": "3", "highlight-languages-desc": "لغات للتواصل",
+    "flow-aes": "تشفير محتوى الفيديو", "flow-rsa": "حماية مفتاح التشفير",
+    "flow-result": "ملف محمي", "flow-result-desc": "مفهوم التشفير الهجين",
+    "copy-email": "نسخ البريد", "email-copied": "تم نسخ البريد الإلكتروني", "email-copy-failed": "تعذر النسخ؛ استخدم رابط البريد الإلكتروني.",
     "brand-subtitle": "الشبكات والاتصالات",
     "nav-home": "الرئيسية", "nav-about": "نبذة عني", "nav-skills": "مهاراتي",
     "nav-experience": "خبراتي", "nav-education": "تكويني", "nav-projects": "مشروعي", "nav-contact": "تواصل معي",
@@ -48,14 +59,25 @@ const translations = {
       { date: "2017", title: "بكالوريا – شعبة تقني رياضي", org: "الجزائر" }
     ],
     languages: [
-      { code: "ع", name: "العربية", level: "اللغة الأم", score: 5 },
-      { code: "FR", name: "الفرنسية", level: "مستوى متوسط", score: 3 },
-      { code: "EN", name: "الإنجليزية", level: "مستوى متقدم", score: 4 }
+      { code: "ع", name: "العربية", level: "اللغة الأم" },
+      { code: "FR", name: "الفرنسية", level: "مستوى متوسط" },
+      { code: "EN", name: "الإنجليزية", level: "مستوى متقدم" }
     ]
   },
   fr: {
     title: "Mohamed Bengrira | Réseaux & Télécommunications",
     skip: "Aller au contenu",
+    "menu-label": "Ouvrir le menu", "menu-close": "Fermer le menu", "language-label": "Choisir la langue",
+    "nav-label": "Navigation principale", "hero-tags-label": "Domaines de spécialité", "portrait-label": "Portrait de Mohamed Bengrira",
+    "contact-strip-label": "Coordonnées", "profile-highlights-label": "Informations professionnelles clés",
+    "theme-light": "Passer au thème clair", "theme-dark": "Passer au thème sombre",
+    "back-top-label": "Retour en haut",
+    "highlight-degree": "Master", "highlight-degree-desc": "Réseaux et télécommunications",
+    "highlight-ccna": "CCNA", "highlight-ccna-desc": "En préparation",
+    "highlight-languages": "3", "highlight-languages-desc": "Langues de communication",
+    "flow-aes": "Chiffrement du contenu vidéo", "flow-rsa": "Protection de la clé de chiffrement",
+    "flow-result": "Fichier protégé", "flow-result-desc": "Principe du chiffrement hybride",
+    "copy-email": "Copier l’e-mail", "email-copied": "Adresse e-mail copiée", "email-copy-failed": "Copie impossible ; utilisez le lien e-mail.",
     "brand-subtitle": "Réseaux & Télécommunications",
     "nav-home": "Accueil", "nav-about": "À propos", "nav-skills": "Compétences",
     "nav-experience": "Expérience", "nav-education": "Formation", "nav-projects": "Projet", "nav-contact": "Contact",
@@ -102,14 +124,25 @@ const translations = {
       { date: "2017", title: "Baccalauréat – série Technique Mathématiques", org: "Algérie" }
     ],
     languages: [
-      { code: "ع", name: "Arabe", level: "Langue maternelle", score: 5 },
-      { code: "FR", name: "Français", level: "Intermédiaire", score: 3 },
-      { code: "EN", name: "Anglais", level: "Avancé", score: 4 }
+      { code: "ع", name: "Arabe", level: "Langue maternelle" },
+      { code: "FR", name: "Français", level: "Intermédiaire" },
+      { code: "EN", name: "Anglais", level: "Avancé" }
     ]
   },
   en: {
     title: "Mohamed Bengrira | Networks & Telecommunications",
     skip: "Skip to content",
+    "menu-label": "Open menu", "menu-close": "Close menu", "language-label": "Choose language",
+    "nav-label": "Main navigation", "hero-tags-label": "Areas of focus", "portrait-label": "Portrait of Mohamed Bengrira",
+    "contact-strip-label": "Contact details", "profile-highlights-label": "Professional highlights",
+    "theme-light": "Switch to light theme", "theme-dark": "Switch to dark theme",
+    "back-top-label": "Back to top",
+    "highlight-degree": "Master’s", "highlight-degree-desc": "Networks & telecommunications",
+    "highlight-ccna": "CCNA", "highlight-ccna-desc": "In preparation",
+    "highlight-languages": "3", "highlight-languages-desc": "Communication languages",
+    "flow-aes": "Video content encryption", "flow-rsa": "Encryption key protection",
+    "flow-result": "Protected file", "flow-result-desc": "Hybrid encryption concept",
+    "copy-email": "Copy email", "email-copied": "Email address copied", "email-copy-failed": "Copy unavailable; use the email link.",
     "brand-subtitle": "Networks & Telecommunications",
     "nav-home": "Home", "nav-about": "About", "nav-skills": "Skills",
     "nav-experience": "Experience", "nav-education": "Education", "nav-projects": "Project", "nav-contact": "Contact",
@@ -156,9 +189,9 @@ const translations = {
       { date: "2017", title: "Baccalaureate – Technical Mathematics", org: "Algeria" }
     ],
     languages: [
-      { code: "ع", name: "Arabic", level: "Native", score: 5 },
-      { code: "FR", name: "French", level: "Intermediate", score: 3 },
-      { code: "EN", name: "English", level: "Advanced", score: 4 }
+      { code: "ع", name: "Arabic", level: "Native" },
+      { code: "FR", name: "French", level: "Intermediate" },
+      { code: "EN", name: "English", level: "Advanced" }
     ]
   }
 };
@@ -204,9 +237,9 @@ function renderLanguages(items) {
       <span class="language-symbol">${safeText(item.code)}</span>
       <div class="language-info">
         <b>${safeText(item.name)}</b>
-        <small>${safeText(item.level)}</small>
-        <div class="language-level" aria-label="${safeText(item.level)}">${Array.from({ length: 5 }, (_, index) => `<i class="${index < item.score ? 'filled' : ''}"></i>`).join('')}</div>
+        <small class="language-level-label">${safeText(item.level)}</small>
       </div>
+      <span class="language-card-mark" aria-hidden="true">✓</span>
     </article>`).join('');
 }
 
@@ -225,6 +258,13 @@ function applyTranslations(language) {
     const key = element.dataset.i18n;
     if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
       element.textContent = dictionary[key];
+    }
+  });
+  $$('[data-i18n-aria]').forEach((element) => {
+    const key = element.dataset.i18nAria;
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+      element.setAttribute('aria-label', dictionary[key]);
+      if (element.hasAttribute('title')) element.setAttribute('title', dictionary[key]);
     }
   });
   updateLanguagePicker(language);
@@ -269,6 +309,8 @@ languageTrigger.addEventListener('click', () => {
 languageMenu.querySelectorAll('.language-option').forEach((option) => {
   option.addEventListener('click', () => {
     applyTranslations(option.dataset.language);
+    // Re-apply the theme so the toggle's accessible label follows the new language.
+    applyTheme(currentTheme);
     closeLanguageMenu();
     languageTrigger.focus();
   });
@@ -288,16 +330,22 @@ const menuToggle = $('#menuToggle');
 const mainNav = $('#mainNav');
 menuToggle.addEventListener('click', () => {
   const isOpen = mainNav.classList.toggle('open');
+  const dictionary = translations[document.documentElement.lang] || translations.ar;
   menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', dictionary[isOpen ? 'menu-close' : 'menu-label']);
 });
 $$('.nav-link').forEach((link) => link.addEventListener('click', () => {
   mainNav.classList.remove('open');
+  const dictionary = translations[document.documentElement.lang] || translations.ar;
   menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-label', dictionary['menu-label']);
 }));
 document.addEventListener('click', (event) => {
   if (!mainNav.contains(event.target) && !menuToggle.contains(event.target)) {
     mainNav.classList.remove('open');
+    const dictionary = translations[document.documentElement.lang] || translations.ar;
     menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', dictionary['menu-label']);
   }
 });
 
@@ -331,5 +379,58 @@ if ('IntersectionObserver' in window) {
 } else {
   $$('.reveal').forEach(item => item.classList.add('is-visible'));
 }
+
+// Theme preference: dark remains the default, with a persistent light option.
+const themeToggle = $('#themeToggle');
+const themeColorMeta = $('meta[name="theme-color"]');
+let currentTheme = 'dark';
+try {
+  const storedTheme = localStorage.getItem('mb-theme');
+  if (storedTheme === 'light' || storedTheme === 'dark') currentTheme = storedTheme;
+} catch (_) { /* storage may be blocked */ }
+
+function applyTheme(theme) {
+  currentTheme = theme === 'light' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = currentTheme;
+  const dictionary = translations[document.documentElement.lang] || translations.ar;
+  const nextLabelKey = currentTheme === 'dark' ? 'theme-light' : 'theme-dark';
+  const label = dictionary[nextLabelKey];
+  themeToggle.setAttribute('aria-label', label);
+  themeToggle.setAttribute('title', label);
+  themeToggle.querySelector('use').setAttribute('href', currentTheme === 'dark' ? '#i-sun' : '#i-moon');
+  if (themeColorMeta) themeColorMeta.setAttribute('content', currentTheme === 'dark' ? '#070d16' : '#f4f7fb');
+  try { localStorage.setItem('mb-theme', currentTheme); } catch (_) { /* ignore storage restrictions */ }
+}
+
+applyTheme(currentTheme);
+themeToggle.addEventListener('click', () => applyTheme(currentTheme === 'dark' ? 'light' : 'dark'));
+
+// Reading progress follows the page scroll position.
+const readingProgressBar = $('#readingProgressBar');
+function updateReadingProgress() {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  readingProgressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+}
+window.addEventListener('scroll', updateReadingProgress, { passive: true });
+window.addEventListener('resize', updateReadingProgress, { passive: true });
+updateReadingProgress();
+
+// Copy the public contact email without navigating away from the portfolio.
+const copyEmailBtn = $('#copyEmailBtn');
+const copyFeedback = $('#copyFeedback');
+const contactEmail = 'mohamedbengrira207@gmail.com';
+copyEmailBtn.addEventListener('click', async () => {
+  const dictionary = translations[document.documentElement.lang] || translations.ar;
+  try {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
+    await navigator.clipboard.writeText(contactEmail);
+    copyFeedback.textContent = dictionary['email-copied'];
+    copyEmailBtn.classList.add('is-copied');
+    window.setTimeout(() => copyEmailBtn.classList.remove('is-copied'), 1400);
+  } catch (_) {
+    copyFeedback.textContent = dictionary['email-copy-failed'];
+  }
+});
 
 $('#currentYear').textContent = new Date().getFullYear();
